@@ -1,0 +1,34 @@
+# One company per line. Matching is case-insensitive, word-boundary, on the LinkedIn company name.
+# Optional aliases after "|". Lines starting with # are ignored.
+# Copy this file to companies.txt and replace with your own targets (companies.txt is git-ignored).
+
+## Luxury & fashion
+LVMH | Moët Hennessy
+Burberry
+Chanel
+Hermès | Hermes
+
+## Beauty & skincare
+L'Oréal | L'Oreal
+Estée Lauder | Estee Lauder
+Charlotte Tilbury
+Sephora
+
+## Big tech & social
+TikTok | ByteDance
+Spotify
+Pinterest
+
+## AI companies
+ElevenLabs
+Synthesia
+
+## Consumer apps
+Revolut
+Duolingo
+
+## Big UK consumer corporations
+Unilever
+Diageo
+Marks & Spencer | M&S
+Tesco

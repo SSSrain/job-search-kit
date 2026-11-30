@@ -1,0 +1,14 @@
+# Your personal data never goes to the repo
+profile.md
+companies.txt
+network.csv
+referrals.csv
+config.json
+cv/*
+!cv/README.md
+!cv/master-cv.example.md
+radar/seen.json
+radar/reports/
+applications/
+__pycache__/
+.DS_Store

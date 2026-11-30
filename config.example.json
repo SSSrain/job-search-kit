@@ -1,0 +1,7 @@
+{
+  "location": "London, England, United Kingdom",
+  "location_ok": "london|greater london|united kingdom$|remote",
+  "keywords": ["marketing", "brand", "product marketing", "go to market",
+               "consumer", "communications", "campaign", "influencer"],
+  "max_pages": 8
+}
