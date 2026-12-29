@@ -1,0 +1,9 @@
+{
+  "location": "Dubai, United Arab Emirates",
+  "location_ok": "dubai|united arab emirates$|\\buae\\b|\\bmena\\b|\\bemea\\b|remote",
+  "keywords": ["marketing manager", "brand manager", "product marketing", "marketing",
+               "campaign", "social media", "communications"],
+  "max_pages": 4,
+  "any_company": true,
+  "max_jobs": 40
+}

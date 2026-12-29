@@ -4,6 +4,7 @@ companies.txt
 network.csv
 referrals.csv
 config.json
+boards.txt
 cv/*
 !cv/README.md
 !cv/master-cv.example.md

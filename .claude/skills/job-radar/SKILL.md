@@ -8,7 +8,8 @@ description: Scan the user's target companies for new roles posted in the last d
 1. Run the scanner from the kit root:
    `python3 radar/scan.py` (add `--hours 72` to look further back).
    It writes `radar/reports/<today>.json` with full descriptions of new roles at companies
-   in `companies.txt`, skipping anything reported before. On Monday it covers the weekend.
+   in `companies.txt` (or at any company, if `any_company` is true in `config.json`) and on the job
+   boards in `boards.txt`, skipping anything reported before. Lines starting with `!` are warnings: tell the user. On Monday it covers the weekend.
    If it finds 0 roles, still write the digest (step 4).
 2. Read `profile.md`. Use only facts from it.
 3. For each role, read the description and score fit 0-100 against the anchors in `profile.md`.

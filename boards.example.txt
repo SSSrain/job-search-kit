@@ -1,0 +1,7 @@
+# Optional: scan companies' own job boards directly (public APIs, no login).
+# Copy to boards.txt. One per line:  system | board name | company
+# The board name is the part of the careers link after the domain:
+#   job-boards.greenhouse.io/<name>   jobs.lever.co/<name>   jobs.ashbyhq.com/<name>
+greenhouse | stripe | Stripe
+lever | zopa | Zopa
+ashby | elevenlabs | ElevenLabs
