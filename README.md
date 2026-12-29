@@ -10,7 +10,18 @@ and helps you apply: tailored CV, referral ask, hiring-manager note, interview p
 |---|---|---|
 | Best for | CV review, scoring jobs you paste, applications, interview prep | Finding jobs, every day |
 | You get | Interview, CV review, a light web search for jobs, scoring, CV and letter drafts, interview prep | All of that, plus the LinkedIn and company-board scanner, a daily 9am digest and a referral pipeline |
-| Install | Upload one zip | Download this folder |
+| Install | Upload one zip | Download one zip, open the folder |
+
+### Claude Code (recommended, no coding)
+You need the Claude desktop app and a plan that includes Claude Code.
+
+1. Download [`job-search-kit-claude-code.zip`](https://github.com/SSSrain/job-search-kit/raw/main/dist/job-search-kit-claude-code.zip) and double-click to unzip it.
+2. Open the Claude app on your computer and go to the **Code** tab.
+3. Choose the `job-search-kit` folder.
+4. Attach your CV and write: *"Help me find a marketing job in Dubai"* (or your city).
+
+It interviews you and sets everything up. If it asks permission to run something, that's the job search.
+Then say *"schedule /job-radar every weekday at 9am"* to get new jobs every morning.
 
 ### Claude app
 1. Download [`marketer-job-search.zip`](https://github.com/SSSrain/job-search-kit/raw/main/dist/marketer-job-search.zip). Don't unzip it.
@@ -21,9 +32,6 @@ and helps you apply: tailored CV, referral ask, hiring-manager note, interview p
 
 It will ask where you're looking and go from there. Save the `profile.md` it gives you in a Project, so
 the next chat remembers you.
-
-### Claude Code
-See [Set up](#set-up-10-minutes) below, then run `/marketer-job-search`.
 
 ## Why it exists
 
@@ -76,9 +84,9 @@ table: 355 rows, which is far fewer real people once duplicates, stale entries a
 role, log everything) gave me my strongest interview process, where cold applications to the same
 kind of company had stayed silent.
 
-## Set up (10 minutes)
+## Set up from the terminal
 
-You need [Claude Code](https://claude.com/claude-code) and Python 3.
+Prefer git? You need [Claude Code](https://claude.com/claude-code) and Python 3.
 
 ```bash
 git clone https://github.com/SSSrain/job-search-kit && cd job-search-kit
